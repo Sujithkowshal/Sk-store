@@ -1,0 +1,8 @@
+{
+  "name": "SK Store",
+  "description": "High-contrast streetwear editorial and affordable multi-category Indian e-commerce store featuring clothing, watches, jewelry, and accessories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
